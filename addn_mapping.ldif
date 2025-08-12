@@ -1,0 +1,7 @@
+dn: cn=example.com,cn=addn,cn=plugins,cn=config
+changetype: add
+objectClass: top
+objectClass: extensibleObject
+cn: example.com
+addn_base: dc=example,dc=com
+addn_filter: (&(objectClass=person)(uid=%s))
