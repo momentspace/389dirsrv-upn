@@ -1,0 +1,10 @@
+[general]
+config_version = 2
+
+[slapd]
+root_password = YourStrongPasswordHere
+instance_name = ds
+
+[backend-userroot]
+sample_entries = yes
+suffix = dc=example,dc=com
